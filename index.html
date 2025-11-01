@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Háčkujeme s Tami</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1 class="logo">Háčkujeme s Tami</h1>
+    <nav>
+      <a href="index.html">Domov</a>
+      <a href="index.html#shop">Obchod</a>
+      <a href="admin.html">Admin</a>
+      <a id="cart-link" href="#cart">Košík (<span id="cart-count">0</span>)</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <h2>Ručne háčkované výrobky s láskou</h2>
+    <p>Všetko od hračiek po dekorácie — každý kúsok je originál.</p>
+  </section>
+
+  <section id="shop">
+    <h3>Produkty</h3>
+    <div id="products" class="products-grid"></div>
+  </section>
+
+  <section id="cart" class="cart hidden">
+    <h3>Košík</h3>
+    <div id="cart-items"></div>
+    <div class="cart-total">Spolu: <span id="cart-total">0</span> €</div>
+    <div class="checkout">
+      <h4>Testovacia platba (fiktívna)</h4>
+      <p>Použi testovaciu kartu: <code>4242 4242 4242 4242</code></p>
+      <button id="pay-btn">Zaplať (test)</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>© Háčkujeme s Tami</div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
